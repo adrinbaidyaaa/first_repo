@@ -1,2 +1,1 @@
-# first_repo
-My first git repo.
+Author = Adrin Baidya
